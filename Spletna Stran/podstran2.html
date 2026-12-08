@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prijava</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navigacija">
+            <a href="index.php">O zvezdah</a> |
+            <a href="podstran1.php">Kontakt</a> |
+            <a href="podstran2.html" aria-current="page">Prijava</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="GlavniN">Prijava</h1>
+        <form class="login-form" action="login.php" method="post">
+            <label for="username">Uporabniško ime</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                maxlength="50"
+                autocomplete="username"
+                required
+            >
+
+            <label for="password">Geslo</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Prijava</button>
+            <p class="form-link">Še nimaš računa? <a href="register.php">Registriraj se</a>.</p>
+        </form>
+    </main>
+
+</body>
+</html>

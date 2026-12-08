@@ -1,0 +1,274 @@
+* {box-sizing: border-box;}
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	background-color: #07111f;
+	background-image: url("https://cdn.mos.cms.futurecdn.net/nEiesZBzy9szP3GZzm8kgc.jpg");
+	background-position: center;
+	background-attachment: fixed;
+	
+}
+
+
+.navigacija {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+	padding: 16px;
+	color: #ffffff;
+}
+
+.navigacija a {
+	color: #ffffff;
+	
+}
+
+.navigacija a:hover {
+	color: #12bfeb;
+}
+
+
+.odsek {
+	margin: 24px 50px 24px;
+}
+
+.GlavniN {
+	color: #ebdb04;
+	font-size: 48px;
+	margin: 24px 0 12px; /*gor, levo in desno, dol*/
+	padding: 12px;
+	text-align: center;
+}
+
+.podN {
+	color: #12bfeb;
+	font-size: 32px;
+	margin: 32px 0 16px;
+	padding: 8px;
+	text-align: center;
+}
+
+#zivljenje-zvezd {
+	color: #ebdb04;
+	text-shadow: 0 0 12px rgba(235, 219, 4, 0.5);
+	letter-spacing: 1px;
+
+}
+
+.glavatxt {
+	color: #f2f2f2;
+	font-size: 20px;
+	margin: 0 200px 24px;
+	padding: 8px;
+	text-align: center;
+}
+
+.maintxt {
+	color: #f2f2f2;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+	line-height: 1.7;
+	max-width: 780px;
+	margin: 0 auto 24px;
+	padding: 8px 16px;
+	text-align: left;
+}
+
+.maintxt a[href^="mailto:"]:hover {
+	color: #12bfeb;
+}
+
+.dva-stolpca {
+	display: flex;
+	gap: 24px;
+	max-width: 1000px;
+	margin: 0 auto 24px;
+	padding: 0 16px;
+}
+
+.slika {
+	display: block;
+	max-width: 50%;
+	height: auto;
+	margin: 24px auto;
+	
+}
+
+.obrazec {
+	width: calc(100% - 64px);
+	max-width: 800px;
+	margin: 24px auto;
+	color: #ff0000;
+	font-size: 20px;
+}
+.obrazec input,
+.obrazec select,
+.obrazec textarea {
+	width: 100%;
+}
+
+.obrazec input[type="radio"] {
+	width: auto;
+}
+
+
+
+.obrazec button {
+    background-color: #ffffff;
+    color: #07111f;
+    font-size: 20px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.tabela {
+	max-width: calc(100% - 32px);
+    max-width: 780px;
+    margin: 24px auto;
+    color: #f2f2f2;
+    background-color: rgba(7, 17, 31, 0.9);
+}
+
+.tabela caption {
+    margin-bottom: 12px;
+    color: #ebc312;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.tabela td {
+    border: 1px solid #f2f2f2;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.tabela th {
+    background-color: rgba(18, 191, 235, 0.2);
+	border: 1px solid #f2f2f2;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.noga {
+	margin-top: 40px;
+	padding: 18px 16px;
+	border-top: 1px solid rgb(255, 255, 255);
+	background-color: rgba(7, 17, 31, 0.9);
+	color: #f2f2f2;
+	text-align: center;
+}
+
+.dva-stolpca {
+    display: flex;
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+    padding: 0 16px;
+}
+
+.stolpec {
+    flex: 1;
+    padding: 16px;
+    color: #f2f2f2;
+    background-color: rgba(7, 17, 31, 0.9);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.stolpec h3 {
+    margin-top: 0;
+    color: #12bfeb;
+}
+
+.motd {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(100% - 32px);
+    max-width: 760px;
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid rgba(18, 191, 235, 0.55);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.motd h2 {
+    margin-top: 0;
+    color: #12bfeb;
+}
+
+.motd > p {
+    font-size: 20px;
+}
+
+.motd-form {
+    display: grid;
+    gap: 8px;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto 0;
+    text-align: left;
+}
+
+.motd-form textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    font: inherit;
+}
+
+.motd-form button {
+    width: fit-content;
+    justify-self: center;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.login-form {
+	display: grid;
+	gap: 12px;
+	width: calc(100% - 32px);
+	max-width: 420px;
+	margin: 24px auto;
+	padding: 24px;
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: 8px;
+	background-color: rgba(7, 17, 31, 0.92);
+	color: #f2f2f2;
+	font: 18px Arial, Helvetica, sans-serif;
+}
+
+.login-form input {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #aeb8c4;
+	border-radius: 4px;
+	font: inherit;
+}
+
+.login-form button {
+	margin-top: 8px;
+	padding: 10px 16px;
+	border: 0;
+	border-radius: 4px;
+	background-color: #12bfeb;
+	color: #07111f;
+	font: inherit;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.form-link,
+.form-message {
+	margin: 8px 0 0;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.form-link a,
+.form-message a {
+	color: #12bfeb;
+}
